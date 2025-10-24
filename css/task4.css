@@ -83,22 +83,22 @@ option{
     color: black;
     
 }
-/* select:hover{
-font-size: 20px;
-} */
+select:hover{
+color: #0078FF;
+}
 .head{
     padding-left: 20px;
     font-size: 35px;
     font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" ;
     transition: .5s ease;
 }
-/* a:hover {
-   font-size: 20px;
+a:hover {
+   color: #0078FF;
 }
 
 .head:hover {
-   font-size: 40px;
-} */
+   color: #0078FF;
+}
 .home{
     width: 100%;
     background-image:linear-gradient(to bottom, rgba(0,0,0,0.4) , rgba(0,0,0,0.7)), url(../images/hero-bg.jpg);
@@ -626,3 +626,4 @@ section{
 }
 .animation {display: inline-block;
 }
+
